@@ -1,0 +1,1 @@
+# mystory folder : main mystory folder of mygame subsystem
